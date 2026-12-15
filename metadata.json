@@ -1,0 +1,6 @@
+{
+  "name": "Skhadi Ayurvedic",
+  "description": "100% Ayurvedic & Natural beauty, skincare, haircare, and personal care boutique in Pitakotte, Sri Lanka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
